@@ -1,0 +1,2 @@
+# CREDIT-DEFAULT-PREDICTION-USING-MACHINE-LEARNING-AND-NEURAL-NETWORKS
+This project focuses on predicting credit default using machine learning algorithms such as Logistic Regression, Decision Trees, Random Forest, and Gradient Boosting, along with Neural Networks. These models are applied on historical credit data to classify clients as defaulters or non-defaulters, improving accuracy in credit risk assessment.
